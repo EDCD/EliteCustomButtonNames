@@ -42,6 +42,7 @@ At the time of writing the folder includes `Generic.buttonMap`, which has every 
 | Saitek/Logitech X56 Throttle| SaitekX56Throttle.buttonMap |
 | Sony DualSense| 054C0CE6.buttonMap |
 | Sony DualSense Edge| 054C0DF2.buttonMap |
+| Thrustmaster SOL-R 6 Throttle| 044F0447.buttonMap |
 | Thrustmaster T.16000M| T16000M.buttonMap |
 | Thrustmaster TWCS| T16000MTHROTTLE.buttonMap |
 | TurtleBeach VelocityOne FlightStick| 10F57055.buttonMap |

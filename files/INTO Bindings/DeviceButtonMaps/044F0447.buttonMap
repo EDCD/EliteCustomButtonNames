@@ -1,0 +1,29 @@
+<!-- Thrustmaster Sol-R 6 Throttle -->
+<Root>
+	<Joy_XAxis>SOLR6 Ministick X</Joy_XAxis>
+	<Joy_YAxis>SOLR6 Ministick Y</Joy_YAxis>
+	<Joy_ZAxis>SOLR6 Throttle</Joy_ZAxis>
+	<Joy_RXAxis>SOLR6 Right Pedal</Joy_RXAxis>
+	<Joy_RYAxis>SOLR6 Left Pedal</Joy_RYAxis>
+	<Joy_RZAxis>SOLR6 Paddle</Joy_RZAxis>
+	<Joy_UAxis>SOLR6 Tuning Wheel</Joy_UAxis>
+	<Joy_VAxis>SOLR6 Rudder</Joy_VAxis>
+	<Joy_POV1Up>SOLR6 Cone [ps4PadU]</Joy_POV1Up>
+	<Joy_POV1Right>SOLR6 Cone [ps4PadR]</Joy_POV1Right>
+	<Joy_POV1Down>SOLR6 Cone [ps4PadD]</Joy_POV1Down>
+	<Joy_POV1Left>SOLR6 Cone [ps4PadL]</Joy_POV1Left>
+	<Joy_1>SOLR6 Thumb Button</Joy_1>
+	<Joy_2>SOLR6 Pinkie</Joy_2>
+	<Joy_3>SOLR6 Ring Finger</Joy_3>
+	<Joy_4>SOLR6 Rocker [ps4PadU]</Joy_4>
+	<Joy_5>SOLR6 Rocker [ps4PadD]</Joy_5>
+	<Joy_6>SOLR6 Ministick Click</Joy_6>
+	<Joy_7>SOLR6 Saddle [ps4PadU]</Joy_7>
+	<Joy_8>SOLR6 Saddle [ps4PadR]</Joy_8>
+	<Joy_9>SOLR6 Saddle [ps4PadD]</Joy_9>
+	<Joy_10>SOLR6 Saddle [ps4PadL]</Joy_10>
+	<Joy_11>SOLR6 Castle [ps4PadU]</Joy_11>
+	<Joy_12>SOLR6 Castle [ps4PadR]</Joy_12>
+	<Joy_13>SOLR6 Castle [ps4PadD]</Joy_13>
+	<Joy_14>SOLR6 Castle [ps4PadL]</Joy_14>
+</Root>
