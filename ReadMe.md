@@ -97,7 +97,12 @@ When you are done, save your changes.
 
 Update: CMDR NutBall has very kindly compiled a preview sheet of all the available icons [here](https://cmdr-nutball.github.io/Elite-Dangerous-buttonmap-Icons/).
 
-We very much welcome contributions extending our device coverage. A GitHub pull request is the simplest way.
+## Contributions are welcome!
+We are eager to extend our coverage for any device not yet covered.
+
+If you would like to add a mapping for a device not yet covered, a pull request is the simplest way. If you are not very familiar with Github, another way is to open an issue and attach your mapping as a file.
+
+If your device is already covered but you'd like to tweak the names, by all means tweak the file locally but it probably doesn't merit a pull request unless there's a mistake. 
 
 ## Troubleshooting
 Elite Dangerous expects valid XML in the buttonMap files, and will reject buttonMaps that do not fully parse without any error messages. If you have any trouble it is recommended that you run your file through a visual XML parser, such as [this one](https://jsonformatter.org/xml-parser), to check for issues.
