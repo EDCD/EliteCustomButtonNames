@@ -44,6 +44,11 @@ you need to adjust the RX/RY axis definitions below.
 	<Joy_13>LSTECS #3 [hts4Square]</Joy_13>
 	<Joy_14>LSTECS #4 [hts4Square]</Joy_14>
 	<Joy_15>LSTECS ARMED [ps4Circle]</Joy_15>
+	<Joy_16>LSTECS PUSH [xb1PadU]</Joy_16>
+	<Joy_17>LSTECS PUSH [xb1PadD]</Joy_17>
+	<Joy_18>LSTECS PUSH [xb1PadR]</Joy_18>
+	<Joy_19>LSTECS PUSH [xb1PadL]</Joy_19>
+	<Joy_20>LSTECS PUSH [hts4HatSwitch]</Joy_20>
 	<Joy_21>LSTECS Back Trig L [x360LBump]</Joy_21>
 	<Joy_22>LSTECS Front Trig L [x360LThumb]</Joy_22>
 	<Joy_23>LSTECS Weapon Select [ps4Circle]</Joy_23>
@@ -61,10 +66,10 @@ you need to adjust the RX/RY axis definitions below.
 	<Joy_35>LSTECS RADIO</Joy_35>
 	<Joy_36>LSTECS MB2</Joy_36>
 	<Joy_37>LSTECS OP EXEC [x360LThumb]</Joy_37>
-	<Joy_38>LSTECS BRK [ps4PadL]</Joy_38>
+	<Joy_38>LSTECS BRK [ps4PadU]</Joy_38>
 	<Joy_39>LSTECS BRK [ps4PadD]</Joy_39>
 	<Joy_40>LSTECS BRK [ps4PadR]</Joy_40>
-	<Joy_41>LSTECS BRK [ps4PadU]</Joy_41>
+	<Joy_41>LSTECS BRK [ps4PadL]</Joy_41>
 	<Joy_42>LSTECS OTS [ps4PadD]</Joy_42>
 	<Joy_43>LSTECS OTS [ps4PadL]</Joy_43>
 	<Joy_44>LSTECS OTS [ps4PadU]</Joy_44>
