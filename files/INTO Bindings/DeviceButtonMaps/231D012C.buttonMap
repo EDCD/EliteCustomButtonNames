@@ -1,10 +1,34 @@
-<!-- VKB STECS Regular Throttle System Mini Plus (Left) -->
+<!-- VKB STECS Regular Throttle System Mini Plus (Left)
+
+This configuration is for the MTGv2 throttle grips in the standard
+out of the box button configuration:
+ - MB1: analog mini-stick
+ - MB2: button
+ - OTS: 5-way POV hat
+ - BRK: 5-way POV hat
+ - Radio: button
+ - Op Exec: button
+
+If you want to use the included OTS analog stick instead of the POV hat,
+you need to adjust the RX/RY axis definitions below.
+
+-->
 <Root>
-	<Joy_RXAxis>LSTECS OTS Vertical [x52prox]</Joy_RXAxis>
-	<Joy_RYAxis>LSTECS OTS Horizontal [x52proy]</Joy_RYAxis>
+	<Joy_RXAxis>LSTECS MB1 Horizontal [x52prox]</Joy_RXAxis>
+	<Joy_RYAxis>LSTECS MB1 Vertical [x52proy]</Joy_RYAxis>
+
+	<!-- If you installed the OTS analog stick, replace the two lines above with:
+
+	<Joy_RXAxis>LSTECS OTS Horizontal [x52prox]</Joy_RXAxis>
+	<Joy_RYAxis>LSTECS OTS Vertical [x52proy]</Joy_RYAxis>
+	<Joy_RZAxis>LSTECS MB1 Horizontal [x52prox]</Joy_RZAxis>
+	<Joy_UAxis>LSTECS MB1 Vertical [x52proy]</Joy_UAxis>
+
+	-->
+
 	<Joy_XAxis>LSTECS Right [xb1htsThr]</Joy_XAxis>
 	<Joy_YAxis>LSTECS Left [xb1htsThr]</Joy_YAxis>
-	<Joy_ZAxis>LSTECS Scoll Z [xb1htsThr]</Joy_ZAxis>
+	<Joy_ZAxis>LSTECS Scroll Z [xb1htsThr]</Joy_ZAxis>
 	<Joy_1>LSTECS SYS [x360Back]</Joy_1>
 	<Joy_2>LSTECS START [ps4Circle]</Joy_2>
 	<Joy_3>LSTECS Mode 1</Joy_3>
@@ -20,6 +44,11 @@
 	<Joy_13>LSTECS #3 [hts4Square]</Joy_13>
 	<Joy_14>LSTECS #4 [hts4Square]</Joy_14>
 	<Joy_15>LSTECS ARMED [ps4Circle]</Joy_15>
+	<Joy_16>LSTECS PUSH [xb1PadU]</Joy_16>
+	<Joy_17>LSTECS PUSH [xb1PadD]</Joy_17>
+	<Joy_18>LSTECS PUSH [xb1PadR]</Joy_18>
+	<Joy_19>LSTECS PUSH [xb1PadL]</Joy_19>
+	<Joy_20>LSTECS PUSH [hts4HatSwitch]</Joy_20>
 	<Joy_21>LSTECS Back Trig L [x360LBump]</Joy_21>
 	<Joy_22>LSTECS Front Trig L [x360LThumb]</Joy_22>
 	<Joy_23>LSTECS Weapon Select [ps4Circle]</Joy_23>
@@ -31,13 +60,18 @@
 	<Joy_29>LSTECS Back Trig R [x360RBump]</Joy_29>
 	<Joy_30>LSTECS Front Trig R [x360RThumb]</Joy_30>
 	<Joy_31>LSTECS ENT</Joy_31>
+	<Joy_32>LSTECS OTS [hts4HatSwitch]</Joy_32>
 	<Joy_33>LSTECS BRK [hts4HatSwitch]</Joy_33>
-	<Joy_34>LSTECS MB1</Joy_34>
+	<Joy_34>LSTECS MB1 [hts4HatSwitch]</Joy_34>
 	<Joy_35>LSTECS RADIO</Joy_35>
 	<Joy_36>LSTECS MB2</Joy_36>
 	<Joy_37>LSTECS OP EXEC [x360LThumb]</Joy_37>
-	<Joy_38>LSTECS BRK [ps4PadL]</Joy_38>
+	<Joy_38>LSTECS BRK [ps4PadU]</Joy_38>
 	<Joy_39>LSTECS BRK [ps4PadD]</Joy_39>
 	<Joy_40>LSTECS BRK [ps4PadR]</Joy_40>
-	<Joy_41>LSTECS BRK [ps4PadU]</Joy_41>
+	<Joy_41>LSTECS BRK [ps4PadL]</Joy_41>
+	<Joy_42>LSTECS OTS [ps4PadD]</Joy_42>
+	<Joy_43>LSTECS OTS [ps4PadL]</Joy_43>
+	<Joy_44>LSTECS OTS [ps4PadU]</Joy_44>
+	<Joy_45>LSTECS OTS [ps4PadR]</Joy_45>
 </Root>
